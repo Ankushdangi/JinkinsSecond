@@ -1,0 +1,96 @@
+{
+  "scannerProperties": [
+    {
+      "key": "sonar.scanner.app",
+      "value": "ScannerMSBuild"
+    },
+    {
+      "key": "sonar.scanner.appVersion",
+      "value": "11.1"
+    },
+    {
+      "key": "sonar.scanner.bootstrapStartTime",
+      "value": "1771845834000"
+    },
+    {
+      "key": "sonar.projectKey",
+      "value": "Suresh"
+    },
+    {
+      "key": "sonar.working.directory",
+      "value": "C:\\Rest Api\\Database_frist\\.sonarqube\\out\\.sonar"
+    },
+    {
+      "key": "sonar.projectBaseDir",
+      "value": "C:\\Rest Api\\Database_frist"
+    },
+    {
+      "key": "sonar.pullrequest.cache.basepath",
+      "value": "C:\\Rest Api\\Database_frist"
+    },
+    {
+      "key": "sonar.sources",
+      "value": "C:\\Rest Api\\Database_frist\\.vs\\Database_frist.slnx\\config\\applicationhost.config,C:\\Rest Api\\Database_frist\\.vs\\Database_frist.slnx\\v18\\DocumentLayout.backup.json,C:\\Rest Api\\Database_frist\\.vs\\Database_frist.slnx\\v18\\DocumentLayout.json"
+    },
+    {
+      "key": "sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "sonar.modules",
+      "value": "6571C8AE-9BAC-9C71-CA45-7D48A1E28279"
+    },
+    {
+      "key": "6571C8AE-9BAC-9C71-CA45-7D48A1E28279.sonar.projectKey",
+      "value": "Suresh:6571C8AE-9BAC-9C71-CA45-7D48A1E28279"
+    },
+    {
+      "key": "6571C8AE-9BAC-9C71-CA45-7D48A1E28279.sonar.projectName",
+      "value": "Database_frist"
+    },
+    {
+      "key": "6571C8AE-9BAC-9C71-CA45-7D48A1E28279.sonar.projectBaseDir",
+      "value": "C:\\Rest Api\\Database_frist\\Database_frist"
+    },
+    {
+      "key": "6571C8AE-9BAC-9C71-CA45-7D48A1E28279.sonar.working.directory",
+      "value": "C:\\Rest Api\\Database_frist\\.sonarqube\\out\\.sonar\\mod0"
+    },
+    {
+      "key": "6571C8AE-9BAC-9C71-CA45-7D48A1E28279.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "6571C8AE-9BAC-9C71-CA45-7D48A1E28279.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "6571C8AE-9BAC-9C71-CA45-7D48A1E28279.sonar.sources",
+      "value": "C:\\Rest Api\\Database_frist\\Database_frist\\Controllers\\EmplooyeController.cs,C:\\Rest Api\\Database_frist\\Database_frist\\Controllers\\WeatherForecastController.cs,C:\\Rest Api\\Database_frist\\Database_frist\\Models\\AppDbContext.cs,C:\\Rest Api\\Database_frist\\Database_frist\\Models\\Employee.cs,C:\\Rest Api\\Database_frist\\Database_frist\\Program.cs,C:\\Rest Api\\Database_frist\\Database_frist\\WeatherForecast.cs,C:\\Rest Api\\Database_frist\\Database_frist\\obj\\Debug\\net10.0\\Database_frist.GlobalUsings.g.cs,\"C:\\Rest Api\\Database_frist\\Database_frist\\obj\\Debug\\net10.0\\.NETCoreApp,Version=v10.0.AssemblyAttributes.cs\",C:\\Rest Api\\Database_frist\\Database_frist\\obj\\Debug\\net10.0\\Database_frist.AssemblyInfo.cs,C:\\Rest Api\\Database_frist\\Database_frist\\obj\\Debug\\net10.0\\Database_frist.MvcApplicationPartsAssemblyInfo.cs,C:\\Rest Api\\Database_frist\\Database_frist\\appsettings.Development.json,C:\\Rest Api\\Database_frist\\Database_frist\\appsettings.json,C:\\Rest Api\\Database_frist\\Database_frist\\Database_frist.http,C:\\Rest Api\\Database_frist\\Database_frist\\Properties\\launchSettings.json,C:\\Rest Api\\Database_frist\\Database_frist\\obj\\Database_frist.csproj.nuget.dgspec.json,C:\\Rest Api\\Database_frist\\Database_frist\\obj\\project.assets.json,C:\\Rest Api\\Database_frist\\Database_frist\\bin\\Debug\\net10.0\\appsettings.Development.json,C:\\Rest Api\\Database_frist\\Database_frist\\bin\\Debug\\net10.0\\appsettings.json,C:\\Rest Api\\Database_frist\\Database_frist\\bin\\Debug\\net10.0\\Database_frist.deps.json,C:\\Rest Api\\Database_frist\\Database_frist\\bin\\Debug\\net10.0\\Database_frist.runtimeconfig.json,C:\\Rest Api\\Database_frist\\Database_frist\\bin\\Debug\\net10.0\\Database_frist.staticwebassets.endpoints.json,C:\\Rest Api\\Database_frist\\Database_frist\\obj\\Debug\\net10.0\\ApiEndpoints.json,C:\\Rest Api\\Database_frist\\Database_frist\\obj\\Debug\\net10.0\\rjsmcshtml.dswa.cache.json,C:\\Rest Api\\Database_frist\\Database_frist\\obj\\Debug\\net10.0\\rjsmrazor.dswa.cache.json,C:\\Rest Api\\Database_frist\\Database_frist\\obj\\Debug\\net10.0\\rpswa.dswa.cache.json,C:\\Rest Api\\Database_frist\\Database_frist\\obj\\Debug\\net10.0\\staticwebassets.build.endpoints.json,C:\\Rest Api\\Database_frist\\Database_frist\\obj\\Debug\\net10.0\\staticwebassets.build.json,C:\\Rest Api\\Database_frist\\Database_frist\\obj\\Debug\\net10.0\\EndpointInfo\\Database_frist.json"
+    },
+    {
+      "key": "6571C8AE-9BAC-9C71-CA45-7D48A1E28279.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Rest Api\\Database_frist\\.sonarqube\\out\\0"
+    },
+    {
+      "key": "6571C8AE-9BAC-9C71-CA45-7D48A1E28279.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Rest Api\\Database_frist\\.sonarqube\\out\\0\\Issues.json"
+    },
+    {
+      "key": "6571C8AE-9BAC-9C71-CA45-7D48A1E28279.sonar.cs.scanner.telemetry",
+      "value": "C:\\Rest Api\\Database_frist\\.sonarqube\\out\\0\\Telemetry.json"
+    },
+    {
+      "key": "sonar.token",
+      "value": "***"
+    },
+    {
+      "key": "sonar.host.url",
+      "value": "http://localhost:9000"
+    },
+    {
+      "key": "sonar.visualstudio.enable",
+      "value": "false"
+    }
+  ]
+}

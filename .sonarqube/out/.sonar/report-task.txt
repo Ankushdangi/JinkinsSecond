@@ -1,0 +1,6 @@
+projectKey=Suresh
+serverUrl=http://localhost:9000
+serverVersion=26.2.0.119303
+dashboardUrl=http://localhost:9000/dashboard?id=Suresh
+ceTaskId=b680df92-4190-43df-b29b-9ce03b96f3ef
+ceTaskUrl=http://localhost:9000/api/ce/task?id=b680df92-4190-43df-b29b-9ce03b96f3ef
